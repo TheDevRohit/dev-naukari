@@ -1,0 +1,15 @@
+const P = { width: 16, height: 16, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round", strokeLinejoin: "round" };
+export const IBag = (p) => <svg {...P} {...p}><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg>;
+export const IPin = (p) => <svg {...P} {...p}><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>;
+export const ILevel = (p) => <svg {...P} {...p}><path d="M4 4v16M8 8h10M8 12h7M8 16h4"/></svg>;
+export const IClock = (p) => <svg {...P} {...p}><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>;
+export const IArrow = (p) => <svg {...P} {...p}><path d="M7 17 17 7M8 7h9v9"/></svg>;
+export const IBolt = (p) => <svg {...P} fill="currentColor" stroke="none" {...p}><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>;
+export const ICheck = (p) => <svg {...P} viewBox="0 0 24 24" {...p}><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none"/><path d="m8 12 3 3 5-6" stroke="#fff" strokeWidth="2.2"/></svg>;
+export const ISearch = (p) => <svg {...P} {...p}><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>;
+export const IGrid = (p) => <svg {...P} {...p}><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>;
+export const IMoney = (p) => <svg {...P} {...p}><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>;
+export const IReset = (p) => <svg {...P} {...p}><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"/></svg>;
+export const IChevron = (p) => <svg {...P} {...p}><path d="m6 9 6 6 6-6"/></svg>;
+export const IMenu = (p) => <svg {...P} width="24" height="24" {...p}><path d="M4 7h16M4 12h16M4 17h16"/></svg>;
+export const ILogo = (p) => <svg width="22" height="22" viewBox="0 0 24 24" {...p}><path d="M12 2 22 12 12 22 2 12z" fill="#1e1b4b"/><path d="M12 7l5 5-5 5-5-5z" fill="#ff6b3d"/></svg>;
