@@ -63,7 +63,7 @@ export default function AdSlot({ size: wanted = "leaderboard", label = true, cla
 function AdsterraBanner({ adKey, width, height, domain }) {
   const html = `<!doctype html><html><head><style>html,body{margin:0;padding:0;overflow:hidden;background:transparent}</style></head><body>
 <script type="text/javascript">atOptions={'key':'${adKey}','format':'iframe','height':${height},'width':${width},'params':{}};</script>
-<script type="text/javascript" src="https://${domain}/${adKey}/invoke.js"></script></body></html>`;
+<script type="text/javascript" src="https://${domain}/${adKey}"></script></body></html>`;
   return (
     <iframe
       title="advertisement"
