@@ -2,13 +2,13 @@
 //  SITE SETTINGS — change everything here, nothing else needed
 // ─────────────────────────────────────────────────────────────
 const siteConfig = {
-  name: "JobKhoj",                         // ← your site name (placeholder)
-  domain: "jobkhoj.in",                    // ← your domain, without https://
-  url: "https://jobkhoj.in",               // ← full URL, used for SEO + sitemap
+  name: "devNaukari",                      // ← your site name (placeholder)
+  domain: "devnaukari.netlify.app",         // ← your domain, without https://
+  url: "https://devnaukari.netlify.app",    // ← full URL, used for SEO + sitemap
   tagline: "Find your next job, faster.",
   description:
     "A job board that connects job seekers with employers. Browse the latest openings, filter by category, location and job type, and apply directly.",
-  contactEmail: "contact@jobkhoj.in",
+  contactEmail: "contact@devnaukari.netlify.app",
   whatsappChannel: "",                     // optional: link to your WhatsApp channel / group
   jobsPerPage: 12,
 
